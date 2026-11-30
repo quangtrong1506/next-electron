@@ -1,8 +1,8 @@
 import {
-  screen,
   BrowserWindow,
   BrowserWindowConstructorOptions,
-  Rectangle
+  Rectangle,
+  screen
 } from 'electron'
 import Store from 'electron-store'
 
